@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    
+<!DOCTYPE html>
+<!-- Declaração do tipo do documento HTML5 -->
+<html lang="pt-BR">
+<!-- Elemento raiz do documento, com idioma português do Brasil -->
+
+<head>
+    <meta charset="UTF-8">
+    <!-- Define a codificação de caracteres para UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Garante que a página seja responsiva em dispositivos móveis -->
+    <title>Site Completo</title>
+    <!-- Título que aparece na aba do navegador -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Link para o arquivo CSS externo que contém os estilos -->
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Contato - Verde Vivo</h1>
+                <p>Entre em contato conosco para mais informações!</p>
+        </div>
+      <section id="contact" class="section">
+            <div class="container">
+                <form id="contact-form">
+                    <label for="name">Nome:</label>
+                    <input type="text" id="name" name="name" required>
+                    
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" required>
+                    
+                    <label for="message">Mensagem:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                    
+                    <button type="submit">Enviar</button>
+                </form>
+                <div id="form-message"></div>
+            </div>
+        </section>
+         <a href="file:///C:/Users/1077858/Documents/Site/index.html" class="voltar">⬆ Voltar ao Início</a>
+        <footer>
+            <div class="container">
+                <p>&copy; 2023 Verde Vivo. Todos os direitos reservados.</p>
+            </div>
+            <style>
+                footer {
+                    background-color: #26a69a;
+                    color: white;
+                    text-align: center;
+                    padding: 25px 0;
+
+                }
+            </style>
+ 
+</body>
+<style>
+     @media (max-width: 768px) {
+            .servicos-container {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+        .voltar {
+            display: inline-block;
+            margin-top: 40px;
+            padding: 12px 20px;
+            background-color: #2e8b57;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+
+        .voltar:hover {
+            background-color: #3cb371;
+        }
+    nav a {
+    position: relative;       /* importante para o ::after */
+    color: white;
+    text-decoration: none;
+    padding: 5px 0;
+}
+
+/* Cria a linha sublinhada invisível */
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;                 /* começa invisível */
+}
+
+/* Ao passar o mouse, a linha cresce */
+nav a:hover::after {
+    width: 100%;              /* fica visível */
+}
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #26a69a;
+            color: rgb(255, 255, 255);
+            padding: 40px 0;
+        }
+        nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+nav a:hover {
+    color: #ffe082;
+}
+
+.section {
+    padding: 50px 0;
+}
+
+.section h2 {
+    color: #009688;
+    margin-bottom: 20px;
+    font-size: 2rem;
+}
+        .container {
+            width: 80%;
+            margin: auto;
+        }
+        h1, h2 {
+            text-align: center;
+        }
+        nav ul {
+            list-style-type: none;
+            padding: 10px;
+            font-size: 50px;
+        }
+        nav ul li {
+            display: inline;
+            margin-right: 20px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+        .section {
+            padding: 20px 0;
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        .botao:hover {
+        background-color: #1abc9c;
+        transform: scale(1.1); /* Aumenta 10% */
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+    }
+    p {
+        font-size: 30px;
+    }
+    h1 {
+        font-size: 50px;
+    }
+    p {
+        width: 80;
+    }
+    .container {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Estilo dos campos do formulário */
+#contact-form label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+#contact-form input,
+#contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+/* Estilo do botão */
+#contact-form button {
+    position: relative;       /* necessário para ::after */
+    background-color: #2e8b57;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin-top: 20px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+    overflow: hidden;
+    transition: background-color 0.3s ease;
+}
+
+/* Linha sublinhada invisível */
+#contact-form button::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background: yellow;
+    transition: width 0.3s ease;
+}
+
+/* Animação do sublinhado ao passar o mouse */
+#contact-form button:hover::after {
+    width: 100%;
+}
+
+/* Mudança de cor do botão ao passar o mouse */
+#contact-form button:hover {
+    background-color: #3cb371;
+}
+</style>
